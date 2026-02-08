@@ -1,0 +1,28 @@
+# --- Maven / Java ---
+**/target/
+HELP.md
+.mvn/wrapper/maven-wrapper.jar
+
+# --- Docker & Infra ---
+data/
+.env
+.docker/
+
+# --- IntelliJ IDEA ---
+.idea
+*.iws
+*.iml
+*.ipr
+
+# --- VS Code ---
+.vscode/
+
+# --- Outros (STS/NetBeans) ---
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+/nbproject/private/
+build/
